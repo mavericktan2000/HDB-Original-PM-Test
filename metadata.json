@@ -1,0 +1,6 @@
+{
+  "name": "Version Comparison Hub",
+  "description": "Holding webpage providing access to old and new versions of the application with side-by-side feature comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
